@@ -27,6 +27,13 @@ Experience (exp_…) → Session Launch → @liforma/client
 **Canonical index:** https://docs.liforma.ai/llms.txt  
 **Do not invent APIs** (no `Liforma.textToSpeech()`, no alternate top-level avatar helpers). Use `Experience` + modes / `speak()`.
 
+## Direct Character playback
+
+Use `Character.create({ projectId, characterId })` from `@liforma/client` for host-supplied text or audio. Attach to a container, wait for `started`, then use `speak(text)` or `play(audio)`. Destroy on unmount. Use Experience for managed conversation. Character sessions require project website permissions or an authorised same-origin server endpoint. Keep keys server-side. Never mix Character and Experience IDs or parse a launch.
+
+- https://docs.liforma.ai/guides/character/
+- https://docs.liforma.ai/sdk-reference/character/
+
 ## Step 1 — Discover what the user already has
 
 Scan the codebase **before** asking. Do not ask questions the repo already answers.

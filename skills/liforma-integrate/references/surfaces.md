@@ -26,21 +26,23 @@ Optional peers: `svelte` ^5; `react` / `react-dom` ^18 \|\| ^19; `@elevenlabs/cl
   import { Experience } from '@liforma/client/svelte';
 </script>
 
-<Experience experienceId="exp_t0i7acmq" />
+<Experience experienceId="exp_rpinb71g" preview />
 ```
 
 ```tsx
 import { Experience } from '@liforma/client/react';
 
 export function Demo() {
-  return <Experience experienceId="exp_t0i7acmq" />;
+  return <Experience experienceId="exp_rpinb71g" preview />;
 }
 ```
 
 ```html
-<script src="https://cdn.liforma.ai/sdk/v2/client.js" defer></script>
-<liforma-experience experience-id="exp_t0i7acmq"></liforma-experience>
+<script src="https://cdn.liforma.ai/sdk/v2/client.js"></script>
+<liforma-experience experience-id="exp_rpinb71g" preview></liforma-experience>
 ```
+
+Use `preview` to defer the player and session until Play. Omit it when the app needs the player immediately. [Developer examples](https://examples.liforma.ai/examples/basic-embed/)
 
 ## Related components
 

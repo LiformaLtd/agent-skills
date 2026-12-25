@@ -23,7 +23,7 @@ Browser (@liforma/client)
 
 For hello-world against public examples (when your origin is allowlisted for demos):
 
-`exp_t0i7acmq`
+`exp_rpinb71g`
 
 Meet gallery: https://www.liforma.ai/meet
 
@@ -36,14 +36,14 @@ Framework:
   import { Experience } from '@liforma/client/svelte';
 </script>
 
-<Experience experienceId="exp_t0i7acmq" />
+<Experience experienceId="exp_rpinb71g" preview />
 ```
 
 Vanilla:
 
 ```html
-<script src="https://cdn.liforma.ai/sdk/v2/client.js" defer></script>
-<liforma-experience experience-id="exp_t0i7acmq"></liforma-experience>
+<script src="https://cdn.liforma.ai/sdk/v2/client.js"></script>
+<liforma-experience experience-id="exp_rpinb71g" preview></liforma-experience>
 ```
 
 ## Gotchas
